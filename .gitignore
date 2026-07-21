@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.DS_Store
+vectorstore/
+data/*.pdf
+data/*.docx
+data/*.pptx
+data/*.txt
+frontend/node_modules/
+frontend/dist/
